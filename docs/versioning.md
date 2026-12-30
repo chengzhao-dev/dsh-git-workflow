@@ -25,8 +25,8 @@
 发布只有一个入口：在**用于发布的那一个提交**上创建 annotated tag，再推送标签。
 
 ```bash
-git tag -a v0.1.1 -m "v0.1.1"
-git push origin v0.1.1
+git tag -a v0.1.2 -m "v0.1.2"
+git push origin v0.1.2
 ```
 
 - 标签必须指向已推送的 `main` 提交，且该提交的内容就是 `package.json` 里那个版本。不要给更早的提交补打新标签，否则 GitHub tag、npm 的 `gitHead` 与 Release 会各指一个提交。

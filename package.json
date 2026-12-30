@@ -1,6 +1,6 @@
 {
   "name": "@chengzhao-dev/dsh-git-workflow",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Git 与 GitHub 交付技能包：九步交付工序、提交信息与身份校验、PR/Issue、Actions、Pages 发布闸门与仓库卫生 · Git and GitHub delivery tooling for DeepSeek Harness",
   "type": "module",
   "main": "./lib/index.js",
@@ -23,7 +23,7 @@
   ],
   "engines": {
     "node": ">=22",
-    "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+    "dsh": ">=0.4.0-rc.2 <0.5.0-0"
   },
   "dsh": {
     "catalog": {
@@ -74,10 +74,10 @@
     "provenance": true
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-skill": ">=0.2.0-rc.1 <0.3.0-0"
+    "@deepseek-ai/dsh-skill": ">=0.4.0-rc.2 <0.5.0-0"
   },
   "devDependencies": {
-    "@deepseek-ai/dsh-skill": ">=0.2.0-rc.1 <0.3.0-0",
+    "@deepseek-ai/dsh-skill": ">=0.4.0-rc.2 <0.5.0-0",
     "@types/node": "^22.20.5",
     "typescript": "^5.9.3"
   }

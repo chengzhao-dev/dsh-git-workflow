@@ -29,10 +29,10 @@ It does not manage repositories or make release decisions for a project. The ski
 ## Install
 
 ```bash
-dsh plugin --profile web add npm:@chengzhao-dev/dsh-git-workflow@0.1.1
+dsh plugin --profile web add npm:@chengzhao-dev/dsh-git-workflow@0.1.2
 ```
 
-Replace `--profile` with the profile actually in use. The desktop app runs a `desktop` profile that it manages as its own; try `dsh plugin --profile desktop add npm:@chengzhao-dev/dsh-git-workflow@0.1.1` first, and if the app rejects the write, use Settings → Plugins → Add plugin with `npm:@chengzhao-dev/dsh-git-workflow@0.1.1`. A GitHub tag also works: `github:chengzhao-dev/dsh-git-workflow#v0.1.1`, but pin a commit or tag and make sure `lib/` is committed.
+Replace `--profile` with the profile actually in use. The desktop app runs a `desktop` profile that it manages as its own; try `dsh plugin --profile desktop add npm:@chengzhao-dev/dsh-git-workflow@0.1.2` first, and if the app rejects the write, use Settings → Plugins → Add plugin with `npm:@chengzhao-dev/dsh-git-workflow@0.1.2`. A GitHub tag also works: `github:chengzhao-dev/dsh-git-workflow#v0.1.2`, but pin a commit or tag and make sure `lib/` is committed.
 
 ## Workspace gate and tool boundaries
 
@@ -108,7 +108,7 @@ npm run check      # tsc --noEmit + link/metadata/package-identity checks
 npm run pack:check # npm pack --dry-run
 ```
 
-Requires Node.js >= 22 and DSH >= 0.2.0-rc.1.
+Requires Node.js >= 22 and DSH >= 0.4.0-rc.2 (<0.5.0-0).
 
 The identity script lives under the skill. It checks the next-push range by default and only scans all history with an explicit `--all`:
 

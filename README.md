@@ -29,10 +29,10 @@
 ## 安装
 
 ```bash
-dsh plugin --profile web add npm:@chengzhao-dev/dsh-git-workflow@0.1.1
+dsh plugin --profile web add npm:@chengzhao-dev/dsh-git-workflow@0.1.2
 ```
 
-`--profile` 换成实际运行的 profile。桌面应用固定跑 `desktop` profile，且该 profile 由应用独占管理；可先试 `dsh plugin --profile desktop add npm:@chengzhao-dev/dsh-git-workflow@0.1.1`，如果应用拒绝写入，再走「设置 → 插件 → 添加插件」，地址填 `npm:@chengzhao-dev/dsh-git-workflow@0.1.1`。跟 GitHub 标签也可以写 `github:chengzhao-dev/dsh-git-workflow#v0.1.1`，但要锁定 commit 或 tag，并确认 `lib/` 已在仓库里。
+`--profile` 换成实际运行的 profile。桌面应用固定跑 `desktop` profile，且该 profile 由应用独占管理；可先试 `dsh plugin --profile desktop add npm:@chengzhao-dev/dsh-git-workflow@0.1.2`，如果应用拒绝写入，再走「设置 → 插件 → 添加插件」，地址填 `npm:@chengzhao-dev/dsh-git-workflow@0.1.2`。跟 GitHub 标签也可以写 `github:chengzhao-dev/dsh-git-workflow#v0.1.2`，但要锁定 commit 或 tag，并确认 `lib/` 已在仓库里。
 
 ## 工作区门禁与工具边界
 
@@ -108,7 +108,7 @@ npm run check      # tsc --noEmit + 链接/元数据/包身份检查
 npm run pack:check # npm pack --dry-run
 ```
 
-要求 Node.js >= 22、DSH >= 0.2.0-rc.1。
+要求 Node.js >= 22、DSH >= 0.4.0-rc.2（<0.5.0-0）。
 
 提交身份脚本位于技能目录，默认检查下一次 push 的范围（显式 `--all` 才检查全部历史）：
 
